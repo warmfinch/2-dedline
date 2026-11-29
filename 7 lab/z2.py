@@ -1,14 +1,5 @@
 def build_user_profile(user_id: int, **kwargs) -> dict:
-    """
-    Создает профиль пользователя, объединяя ID и доп. инфо
-
-    Args: 
-        user_id (int): Обязательный ID Пользователя 
-        **kwargs: Произвольные именнованные аргументы. 
-
-    Returns:
-        dict: Словарь с данными профиля. 
-    """
+   
     profile = {'user_id': user_id}
     profile.update(kwargs)
     return profile
